@@ -13,6 +13,9 @@ Info on Google Maps [MarkerClusterer MarkerClustererPlus](http://code.google.com
 So there isn't any confusion, let's add a gray outline around LA County.
 Example is here [LA County](http://www.zipmap.net/California/Los_Angeles_County.htm)
 
+**Update Geocoding**  
+We are seeing some issues with geocoding when a submitter inputs a strange character in the address field. Attempt to geocode the provided address BEFORE inserting it, checking for errors first.
+
 **New Categories**  
 Dev Houses  
 Consulting
