@@ -9,8 +9,8 @@ iOS - works great on iPad but the right nav doesn't display on iPhone. Can we im
 Several Companies share the same address and currently the markers are overlapping.
 Info on Google Maps [MarkerClusterer MarkerClustererPlus](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries)
 
-Outline LA County
-So there isn't any confusion, let's add an outline around LA County.  
+**Outline LA County**  
+So there isn't any confusion, let's add a gray outline around LA County.
 Example is here [LA County](http://www.zipmap.net/California/Los_Angeles_County.htm)
 
 **New Categories**  
@@ -25,3 +25,6 @@ When you click on a category, display the list of companies in ABC order.
 
 **Raw Map**  
 A secondary map /raw is created where all company submissions are auto-accepted. The main map remains as individually reviewed before accepted.
+
+**Uber Represent Map**
+As other cities add their Represent Maps we should figure out a way to concatenate them into a giant big map.
