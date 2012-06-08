@@ -29,5 +29,5 @@ Working directly in the DB to fix entries and approve them is not super fun.
 **Raw Map**  
 A secondary map /raw is created where all company submissions are auto-accepted. The main map remains as individually reviewed before accepted.
 
-**Uber Represent Map**
+**Uber Represent Map**  
 As other cities add their Represent Maps we should figure out a way to concatenate them into a giant big map.
