@@ -23,6 +23,9 @@ Ability to search for companies by name
 **List Companies by Category**  
 When you click on a category, display the list of companies in ABC order.
 
+**Admin Page**  
+Working directly in the DB to fix entries and approve them is not super fun.
+
 **Raw Map**  
 A secondary map /raw is created where all company submissions are auto-accepted. The main map remains as individually reviewed before accepted.
 
