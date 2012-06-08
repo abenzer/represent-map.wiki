@@ -5,6 +5,6 @@ The license is under [CC-BY-SA](http://creativecommons.org/licenses/by-sa/2.0/) 
 Add your website here when you have it up and running!
 
 <3
-Alex Benzer
-Tara Brown
-Sean Bonner
+[@abenzer](http://twitter.com/abenzer),
+[@tara](http://twitter.com/abenzer)
+[@seanbonner](http://twitter.com/seanbonner)
