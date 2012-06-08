@@ -1,3 +1,6 @@
+**Add "Made With RepresentMap"**  
+Add link to the github
+
 **Add City, State, Zip**  
 We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
 
@@ -19,6 +22,7 @@ We are seeing some issues with geocoding when a submitter inputs a strange chara
 **New Categories**  
 Dev Houses  
 Consulting
+Hiring (Tara is getting info from jobvite API)
 
 **Search**  
 Ability to search for companies by name
