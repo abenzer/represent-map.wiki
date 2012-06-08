@@ -1,1 +1,10 @@
-Welcome to the represent-map wiki!
+We are stoked that other cities outside Los Angeles want to create their own "Represent X Map" to promote their tech startup community and we are happy to help out. The only thing we ask is that you respect the CC-BY-SA license and you freely share any feature updates and bug fixes.
+
+The license is under [CC-BY-SA](http://creativecommons.org/licenses/by-sa/2.0/) which means that you are free to Remix and Share but we ask that you give Represent.LA credit with a link back to [represent.la](http://represent.la).
+
+Add your website here when you have it up and running!
+
+<3
+Alex Benzer
+Tara Brown
+Sean Bonner
