@@ -21,7 +21,7 @@ We are seeing some issues with geocoding when a submitter inputs a strange chara
 
 **New Categories**  
 Dev Houses  
-Consulting
+Consulting  
 Hiring (Tara is getting info from jobvite API)
 
 **Search**  
