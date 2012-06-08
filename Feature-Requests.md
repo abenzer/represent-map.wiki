@@ -1,5 +1,5 @@
 **Add "Made With RepresentMap"**  
-Add link to the github
+Add link on the represent.la map to this github
 
 **Add City, State, Zip**  
 We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
