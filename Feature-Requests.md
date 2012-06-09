@@ -1,4 +1,4 @@
-**Add "Made With RepresentMap"**  
+**Add "Made With RepresentMap" to Sidebar**  
 Add a link on the represent.la map sidebar to this github
 
 **Add marker icons to the left of each category**
