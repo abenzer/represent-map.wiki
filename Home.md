@@ -8,3 +8,9 @@ Add your website here when you have it up and running!
 [@abenzer](http://twitter.com/abenzer),
 [@tara](http://twitter.com/abenzer)
 [@seanbonner](http://twitter.com/seanbonner)
+
+-------------
+
+Some other maps based on this project:
+
+- http://lacoffeeclub.com/roaster-map/
