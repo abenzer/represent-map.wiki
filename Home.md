@@ -13,5 +13,5 @@ Add your website here when you have it up and running!
 
 Some other maps based on this project:
 
-- [LA Coffee Club] http://lacoffeeclub.com/roaster-map/  
-- [Boston Founded] http://www.bostonfounded.com/  
+- [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
+- [Boston Founded](http://www.bostonfounded.com/)  
