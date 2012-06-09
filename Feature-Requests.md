@@ -1,12 +1,15 @@
 **Add "Made With RepresentMap"**  
-Add link on the represent.la map to this github
+Add a link on the represent.la map sidebar to this github
+
+**Add marker icons to the left of each category**
+Boston Founded added the marker icons to the sidebar and it looks nice. Only modification would be to make them slightly smaller and to the left of the category names.
 
 **Add City, State, Zip**  
 We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
 
 **Mobile**  
 Android - there have been reports that the map doesn't display on Android Phones. Sounds like something needs to be implemented so the map displays.  
-iOS - works great on iPad but the right nav doesn't display on iPhone. Can we implement it in Landscape mode?
+FIXED 06/09/12 iOS - works great on iPad but the right nav doesn't display on iPhone. Can we implement it in Landscape mode?
 
 **Marker Cluster**  
 Several Companies share the same address and currently the markers are overlapping.
