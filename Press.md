@@ -6,6 +6,7 @@ Here's all the write-ups on Represent.LA:
 [SoCalTech](http://www.socaltech.com/represent_la_looks_to_map_la_startups/s-0043120.html)  
 [KPCC](http://www.scpr.org/blogs/economy/2012/06/08/6555/possibly-meaningless-l-startup-map-everyone-talkin/)  
 [EByline](http://ebyline.biz/2012/06/representla-puts-ebyline-on-the-map/)  
+[LA Startups](http://lastartups.wordpress.com/2012/06/09/los-angeles-startups-on-the-map-literally/)  
 [Earbits](http://blog.earbits.com/online_radio/find-earbits-on-the-represent-la-map-of-silicon-beach-startups/)  
 [LA I Am Yours](http://www.laimyours.com/19497/represent-la/)  
 [Yo Venice](http://www.yovenice.com/2012/06/04/mapping-the-la-tech-scene/)  
