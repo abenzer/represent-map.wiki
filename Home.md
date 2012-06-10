@@ -4,7 +4,7 @@ The license is under [CC-BY-SA](http://creativecommons.org/licenses/by-sa/2.0/) 
 
 Checkout the [Feature Requests](https://github.com/abenzer/represent-map/wiki/Feature-Requests) and [Bugs](https://github.com/abenzer/represent-map/issues) being worked on.  
 
-Feel free to read the [Press coversage](https://github.com/abenzer/represent-map/wiki/Press) too!  
+Feel free to read the [Press Coverage](https://github.com/abenzer/represent-map/wiki/Press)!  
 
 <3
 [@abenzer](http://twitter.com/abenzer),
