@@ -30,8 +30,9 @@ Dev Houses
 Consulting  
 Hiring (Tara is getting info from jobvite API)
 
-**Search**  
-Ability to search for companies by name
+_**Search**  _
+_Ability to search for companies by name_
+- Done
 
 **List Companies by Category**  
 When you click on a category, display the list of companies in ABC order.
