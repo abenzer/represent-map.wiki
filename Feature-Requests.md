@@ -3,8 +3,9 @@ _Add a link on the represent.la map sidebar to this github_
 - Done
 
 
-**Add marker icons to the left of each category**
-Boston Founded added the marker icons to the sidebar and it looks nice. Only modification would be to make them slightly smaller and to the left of the category names.
+_**Add marker icons to the left of each category**_
+_Boston Founded added the marker icons to the sidebar and it looks nice. Only modification would be to make them slightly smaller and to the left of the category names._
+- Done
 
 **Add City, State, Zip**  
 We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
