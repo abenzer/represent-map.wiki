@@ -1,10 +1,10 @@
-We are stoked that other cities outside Los Angeles want to create their own "Represent X Map" to promote their tech startup community and we are happy to help out. The only thing we ask is that you respect the CC-BY-SA license and you freely share any feature updates and bug fixes.
+We are stoked that other cities outside Los Angeles want to create their own "Represent X Map" to promote their tech startup community and we are happy to help out. The only thing we ask is that you respect the CC-BY-SA license and you freely share any feature updates and bug fixes.  
 
-The license is under [CC-BY-SA](http://creativecommons.org/licenses/by-sa/2.0/) which means that you are free to Remix and Share but we ask that you give Represent.LA credit "Based on Represent.LA" with a link back to [represent.la](http://represent.la).
+The license is under [CC-BY-SA](http://creativecommons.org/licenses/by-sa/2.0/) which means that you are free to Remix and Share but we ask that you give Represent.LA credit "Based on Represent.LA" with a link back to [represent.la](http://represent.la).  
 
-Add your website here when you have it up and running!
+Checkout the [Feature Requests](https://github.com/abenzer/represent-map/wiki/Feature-Requests) and [Bugs](https://github.com/abenzer/represent-map/issues) being worked on.  
 
-Checkout the [Feature Requests](https://github.com/abenzer/represent-map/wiki/Feature-Requests) and [Bugs](https://github.com/abenzer/represent-map/issues) being worked on.
+Feel free to read the [Press coversage](https://github.com/abenzer/represent-map/wiki/Press) too!  
 
 <3
 [@abenzer](http://twitter.com/abenzer),
@@ -13,7 +13,7 @@ Checkout the [Feature Requests](https://github.com/abenzer/represent-map/wiki/Fe
 
 -------------
 
-Some other maps based on this project:
+Add your website here when you have it up and running!  
 
 - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
 - [Boston Founded](http://www.bostonfounded.com/)  
