@@ -17,3 +17,4 @@ Add your website here when you have it up and running!
 
 - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
 - [Boston Founded](http://www.bostonfounded.com/)  
+- [StartupSeattle](http://www.StartupSeattle.org/)
