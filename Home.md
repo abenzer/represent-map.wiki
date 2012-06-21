@@ -15,6 +15,7 @@ Feel free to read the [Press Coverage](https://github.com/abenzer/represent-map/
 
 Add your website here when you have it up and running!  
 
+- [Aloha Startups](http://www.alohastartups.com/map/) 
+- [Boston Founded](http://www.bostonfounded.com/) 
 - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
-- [Boston Founded](http://www.bostonfounded.com/)  
 - [StartupSeattle](http://www.StartupSeattle.org/)
