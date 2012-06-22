@@ -15,7 +15,8 @@ Feel free to read the [Press Coverage](https://github.com/abenzer/represent-map/
 
 Add your website here when you have it up and running!  
 
-- [Aloha Startups](http://www.alohastartups.com/map/) 
-- [Boston Founded](http://www.bostonfounded.com/) 
-- [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
-- [StartupSeattle](http://www.StartupSeattle.org/)
+- Hawaii - [Aloha Startups](http://www.alohastartups.com/map/) 
+- Boston, Ma. - [Boston Founded](http://www.bostonfounded.com/) 
+- Los Angeles, Ca. - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
+- Seattle, Wa. - [StartupSeattle](http://www.StartupSeattle.org/)
+- Vienna, Austria - [StartVIE](http://www.startvie.at) 
