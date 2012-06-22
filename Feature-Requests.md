@@ -37,6 +37,10 @@ _Ability to search for companies by name_
 **List Companies by Category**  
 When you click on a category, display the list of companies in ABC order.
 
+**World Map with Links to RepX Maps**  
+- Add a second tab "Other Cities" 
+- Add markers to each city and a link to their map 
+
 **Admin Page**  
 Working directly in the DB to fix entries and approve them is not super fun.
 
