@@ -41,6 +41,9 @@ When you click on a category, display the list of companies in ABC order.
 - Add a second tab "Other Cities" 
 - Add markers to each city and a link to their map 
 
+**Communication/Chat**  
+So people can instigate/discuss companies/other topics (c/o Eric Nakagawa)  
+
 **Admin Page**  
 Working directly in the DB to fix entries and approve them is not super fun.
 
