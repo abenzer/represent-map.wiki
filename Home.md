@@ -23,6 +23,6 @@ Add your website here when you have it up and running!
 - Vienna, Austria - [StartVIE](http://www.startvie.at) 
 
 Coming soon:  
-Boulder
-Toronto
+Boulder  
+Toronto  
 ...
