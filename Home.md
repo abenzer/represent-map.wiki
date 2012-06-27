@@ -21,3 +21,8 @@ Add your website here when you have it up and running!
 - Los Angeles, Ca. - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
 - Seattle, Wa. - [StartupSeattle](http://www.StartupSeattle.org/)
 - Vienna, Austria - [StartVIE](http://www.startvie.at) 
+
+Coming soon:  
+Boulder
+Toronto
+...
