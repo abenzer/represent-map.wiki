@@ -45,8 +45,9 @@ _When you click on a category, display the list of companies in ABC order._
 **Communication/Chat**  
 So people can instigate/discuss companies/other topics (c/o Eric Nakagawa)  
 
-**Admin Page**  
-Working directly in the DB to fix entries and approve them is not super fun.
+_**Admin Page**  _
+_Working directly in the DB to fix entries and approve them is not super fun._
+- done
 
 **Raw Map**  
 A secondary map /raw is created where all company submissions are auto-accepted. The main map remains as individually reviewed before accepted.
