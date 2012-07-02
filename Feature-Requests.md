@@ -34,8 +34,9 @@ _**Search**  _
 _Ability to search for companies by name_
 - Done
 
-**List Companies by Category**  
-When you click on a category, display the list of companies in ABC order.
+_**List Companies by Category**  _
+_When you click on a category, display the list of companies in ABC order._
+- Done
 
 **World Map with Links to RepX Maps**  
 - Add a second tab "Other Cities" 
