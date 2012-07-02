@@ -10,9 +10,10 @@ _Boston Founded added the marker icons to the sidebar and it looks nice. Only mo
 **Add City, State, Zip**  
 We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
 
-**Mobile**  
-Android - there have been reports that the map doesn't display on Android Phones. Sounds like something needs to be implemented so the map displays.  
-FIXED 06/09/12 iOS - works great on iPad but the right nav doesn't display on iPhone. Can we implement it in Landscape mode?
+_**Mobile**  _
+_Android - there have been reports that the map doesn't display on Android Phones. Sounds like something needs to be implemented so the map displays.  _
+_FIXED 06/09/12 iOS - works great on iPad but the right nav doesn't display on iPhone. Can we implement it in Landscape mode?_
+- Done - going to avoid landscape mode and just offer up the basic map on mobile for now.
 
 **Marker Cluster**  
 Several Companies share the same address and currently the markers are overlapping.
