@@ -18,6 +18,7 @@ Add your website here when you have it up and running!
 - Berlin, Germany - [Berlin Startups](http://berlinstartups.com) 
 - Boston, Ma. - [Boston Founded](http://www.bostonfounded.com/) 
 - Hawaii - [Aloha Startups](http://www.alohastartups.com/map/) 
+- Kiel, Germany - [Kiel Startups](http://kielstartups.com) 
 - Los Angeles, Ca. - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
 - Seattle, Wa. - [StartupSeattle](http://www.StartupSeattle.org/)
 - Vienna, Austria - [StartVIE](http://www.startvie.at) 
