@@ -26,4 +26,5 @@ Add your website here when you have it up and running!
 Coming soon:  
 Boulder  
 Toronto  
+Scandinavia (Copenhagen, Denmark; Helsinki, Finland; Reykjavik, Iceland; Oslo, Norway; Stockholm, Sweden) - Søren Therkelsen & Joel Enquist
 ...
