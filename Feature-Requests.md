@@ -1,39 +1,39 @@
-**Add City, State, Zip**  
+**Add City, State, Zip**
 We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
 
-**Marker Cluster**  
+**Marker Cluster**
 Several Companies share the same address and currently the markers are overlapping.
 Info on Google Maps [MarkerClusterer MarkerClustererPlus](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries)
 
-**Outline LA County**  
+**Outline LA County**
 So there isn't any confusion, let's add a gray outline around LA County.
 Example is here [LA County](http://www.zipmap.net/California/Los_Angeles_County.htm)
 
-**Update Geocoding**  
+**Update Geocoding**
 We are seeing some issues with geocoding when a submitter inputs a strange character in the address field. Attempt to geocode the provided address BEFORE inserting it, checking for errors first.
 
-**Uber Represent Map**  
+**Uber Represent Map**
 As other cities add their Represent Maps we should figure out a way to concatenate them into a giant big map.
 
-**World Map with Links to RepX Maps**  
-- Add a second tab "Other Cities" 
-- Add markers to each city and a link to their map 
+**World Map with Links to RepX Maps**
+- Add a second tab "Other Cities"
+- Add markers to each city and a link to their map
 
-**New Categories**  
-Consulting (Done)  
+**New Categories**
+Consulting (Done)
 Hiring (Tara is getting info from jobvite API)
 
-**Raw Map**  
+**Raw Map**
 A secondary map /raw is created where all company submissions are auto-accepted. The main map remains as individually reviewed before accepted.
 
-**Communication/Chat**  
-So people can instigate/discuss companies/other topics (c/o Eric Nakagawa)  
+**Communication/Chat**
+So people can instigate/discuss companies/other topics (c/o Eric Nakagawa)
 
-**Feed for Updates**  
-An RSS feed or a (separate) Twitter account to follow updates and additions to the list. (c/o Shane Becker)  
+**Feed for Updates**
+An RSS feed or a (separate) Twitter account to follow updates and additions to the list. (c/o Shane Becker @veganstraightedge)
 
-**Export List**  
-Export List of Name, Location, Description (c/o Ashley Wysocki)  
+**Export List**
+Export List of Name, Location, Description (c/o Ashley Wysocki)
 
 _**Add "Made With RepresentMap" to Sidebar**  _
 _Add a link on the represent.la map sidebar to this github_
