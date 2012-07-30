@@ -28,5 +28,6 @@ Coming soon:
 Boulder  
 Toronto  
 Scandinavia (Copenhagen, Denmark; Helsinki, Finland; Reykjavik, Iceland; Oslo, Norway; Stockholm, Sweden) - Søren Therkelsen & Joel Enquist
+
 Silicon Valley - LinkSV.com & Joel Enquist
 ...
