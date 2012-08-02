@@ -19,7 +19,8 @@ Add your website here when you have it up and running!
 - Boston, Ma. - [Boston Founded](http://www.bostonfounded.com/) 
 - Hawaii - [Aloha Startups](http://www.alohastartups.com/map/) 
 - Kiel, Germany - [Kiel Startups](http://kielstartups.com) 
-- Linz, Austria - 
+- Israel - [Mapped In Israel](http://mappedinisrael.com/)  
+- Linz, Austria - [StartUP Linz](http://startuplinz.at/)  
 - Los Angeles, Ca. - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
