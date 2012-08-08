@@ -1,20 +1,20 @@
+**World Map with Links to RepX Maps**
+- RepresentMap.com  
+- Add markers to each map and a link
+
+**Add Categories**
+- Add the field  
+- Get a list of categories  
+- Our Intern will work with companies to update the category  
+- Hiring (look at Jobvite API)
+
 **Marker Cluster**
+Lots of discussion around this but no solution yet. Want Input!!  
 Several Companies share the same address and currently the markers are overlapping.
 Info on Google Maps [MarkerClusterer MarkerClustererPlus](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries)
 
 **Update Geocoding**
 We are seeing some issues with geocoding when a submitter inputs a strange character in the address field. Attempt to geocode the provided address BEFORE inserting it, checking for errors first.
-
-**Uber Represent Map**
-As other cities add their Represent Maps we should figure out a way to concatenate them into a giant big map.
-
-**World Map with Links to RepX Maps**
-- Add a second tab "Other Cities"
-- Add markers to each city and a link to their map
-
-**New Categories**
-Consulting (Done)
-Hiring (Tara is getting info from jobvite API)
 
 **Raw Map**
 A secondary map /raw is created where all company submissions are auto-accepted. The main map remains as individually reviewed before accepted.
