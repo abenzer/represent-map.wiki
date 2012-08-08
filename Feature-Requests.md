@@ -1,12 +1,17 @@
-**World Map with Links to RepX Maps**
-- RepresentMap.com  
-- Add markers to each map and a link
+**Events**  
+- Add events to the map  
 
-**Add Categories**
-- Add the field  
-- Get a list of categories  
-- Our Intern will work with companies to update the category  
-- Hiring (look at Jobvite API)
+**World Map with Links to RepX Maps**  
+- RepresentMap.com  
+- Add markers to each map and a link  
+
+**Add Categories/Tags**  
+- Add the field of tags
+- Rep.LA will work with companies to update the tags  
+- Hiring Category (look at Jobvite API)  
+
+**Feed for Updates**
+An RSS feed or a Twitter account to follow updates and additions to the list. (c/o Shane Becker @veganstraightedge)
 
 **Marker Cluster**
 Lots of discussion around this but no solution yet. Want Input!!  
@@ -21,9 +26,6 @@ A secondary map /raw is created where all company submissions are auto-accepted.
 
 **Communication/Chat**
 So people can instigate/discuss companies/other topics (c/o Eric Nakagawa)
-
-**Feed for Updates**
-An RSS feed or a (separate) Twitter account to follow updates and additions to the list. (c/o Shane Becker @veganstraightedge)
 
 **Export List**
 Export List of Name, Location, Description (c/o Ashley Wysocki)
