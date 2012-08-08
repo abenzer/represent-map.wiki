@@ -6,26 +6,28 @@
 - Add markers to each map and a link  
 
 **Add Categories/Tags**  
-- Add the field of tags
+- Add the field of tags  
 - Rep.LA will work with companies to update the tags  
 - Hiring Category (look at Jobvite API)  
 
 **Feed for Updates**
-An RSS feed or a Twitter account to follow updates and additions to the list. (c/o Shane Becker @veganstraightedge)
+- An RSS feed or a Twitter account to follow updates and additions to the list. (c/o Shane Becker @veganstraightedge)
+
+**Communication/Chat**
+- So people can instigate/discuss companies/other topics (c/o Eric Nakagawa)  
+- Social Engine would be great for this  
 
 **Marker Cluster**
-Lots of discussion around this but no solution yet. Want Input!!  
-Several Companies share the same address and currently the markers are overlapping.
-Info on Google Maps [MarkerClusterer MarkerClustererPlus](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries)
+- Lots of discussion around this but no solution yet. Want Input!!  
+- Several Companies share the same address and currently the markers are overlapping.
+- Info on Google Maps [MarkerClusterer MarkerClustererPlus](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries)
 
 **Update Geocoding**
-We are seeing some issues with geocoding when a submitter inputs a strange character in the address field. Attempt to geocode the provided address BEFORE inserting it, checking for errors first.
+- We are seeing some issues with geocoding when a submitter inputs a strange character in the address field.  
+- Attempt to geocode the provided address BEFORE inserting it, checking for errors first.
 
 **Raw Map**
 A secondary map /raw is created where all company submissions are auto-accepted. The main map remains as individually reviewed before accepted.
-
-**Communication/Chat**
-So people can instigate/discuss companies/other topics (c/o Eric Nakagawa)
 
 **Export List**
 Export List of Name, Location, Description (c/o Ashley Wysocki)
