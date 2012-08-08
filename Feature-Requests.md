@@ -1,13 +1,6 @@
-**Add City, State, Zip**
-We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
-
 **Marker Cluster**
 Several Companies share the same address and currently the markers are overlapping.
 Info on Google Maps [MarkerClusterer MarkerClustererPlus](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries)
-
-**Outline LA County**
-So there isn't any confusion, let's add a gray outline around LA County.
-Example is here [LA County](http://www.zipmap.net/California/Los_Angeles_County.htm)
 
 **Update Geocoding**
 We are seeing some issues with geocoding when a submitter inputs a strange character in the address field. Attempt to geocode the provided address BEFORE inserting it, checking for errors first.
@@ -34,6 +27,13 @@ An RSS feed or a (separate) Twitter account to follow updates and additions to t
 
 **Export List**
 Export List of Name, Location, Description (c/o Ashley Wysocki)
+
+**Add City, State, Zip**
+We currently only have one Address line and submitters are not always including the city and state so we need to add those fields.
+
+**Outline LA County**
+So there isn't any confusion, let's add a gray outline around LA County.
+Example is here [LA County](http://www.zipmap.net/California/Los_Angeles_County.htm)
 
 _**Add "Made With RepresentMap" to Sidebar**  _
 _Add a link on the represent.la map sidebar to this github_
