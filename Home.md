@@ -28,6 +28,7 @@ Add your website here when you have it up and running!
 - Vienna, Austria - [StartVIE](http://www.startvie.at) 
 - Switzerland - [Swiss Startups] (http://www.swissstartups.org/)  
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
+- Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)
 
 Coming soon:  
 Boulder  
