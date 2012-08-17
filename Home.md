@@ -30,6 +30,7 @@ Add your website here when you have it up and running!
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
 - Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)
 - Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)
+- Eastern Europe - [New Europe](http://eaststartmap.com/all/)
 
 Coming soon:  
 Boulder  
