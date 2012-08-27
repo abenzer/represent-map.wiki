@@ -32,6 +32,7 @@ Add your website here when you have it up and running!
 - Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)
 - Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)
 - Eastern Europe - [New Europe](http://eaststartmap.com/all/)
+- Boise, Id. - [Startup Boise](http://startupboise.org)
 
 Coming soon:  
 Boulder  
