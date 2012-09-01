@@ -25,7 +25,7 @@ Add your website here when you have it up and running!
 - Netherlands - [Netherlands](http://startupmap.nl)  
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
-- Seattle, Wa. - [StartupSeattle](http://www.StartupSeattle.org/)
+- Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)
 - Vienna, Austria - [StartVIE](http://www.startvie.at) 
 - Switzerland - [Swiss Startups] (http://www.swissstartups.org/)  
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
