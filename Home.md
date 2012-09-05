@@ -15,29 +15,33 @@ Feel free to read the [Press Coverage](https://github.com/abenzer/represent-map/
 
 Add your website here when you have it up and running!  
 
-- Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)
-- Berlin, Germany - [Berlin Startups](http://berlinstartups.com) 
-- Boise, Id. - [Startup Boise](http://startupboise.org)
-- Boston, Ma. - [Boston Founded](http://www.bostonfounded.com/) 
+- Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)  
+- Berlin, Germany - [Berlin Startups](http://berlinstartups.com)  
+- Boise, Id. - [Startup Boise](http://startupboise.org)  
+- Boston, Ma. - [Boston Founded](http://www.bostonfounded.com/)  
+- Calgary, AB - [Calgary Tech Startup](http://www.calgarytechstartup.com/)  
 - Colorado Springs, CO - [Startup Colorado Springs](http://startupcoloradosprings.com/map/)  
-- Eastern Europe - [New Europe](http://eaststartmap.com/all/)
-- Edmonton, AB - [
-- Hawaii - [Aloha Startups](http://www.alohastartups.com/map/) 
+- Eastern Europe - [New Europe](http://eaststartmap.com/all/)  
+- Edmonton, AB - [Edmonton Tech Startup](http://www.edmontontechstartup.com/)  
+- Hawaii - [Aloha Startups](http://www.alohastartups.com/map/)  
 - Israel - [Mapped In Israel](http://mappedinisrael.com/)  
-- Kiel, Germany - [Kiel Startups](http://kielstartups.com) 
+- Kiel, Germany - [Kiel Startups](http://kielstartups.com)  
 - Linz, Austria - [StartUP Linz](http://startuplinz.at/)  
 - London, UK - [Startup Map London](http://www.startupmaplondon.co.uk/)  
-- London - [Startup London] (http://london.startupdojo.co.uk)
+- London - [Startup London] (http://london.startupdojo.co.uk)  
 - Los Angeles, Ca. - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
-- Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)
+- Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)  
+- Montreal, QB - [Montreal Tech Startup](http://www.montrealtechstartup.com/)  
 - Netherlands - [Netherlands](http://startupmap.nl)  
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
+- Ottawa, ON - [Ottawa Tech Startup](http://www.ottawatechstartup.com/)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
-- Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)
-- Switzerland - [Swiss Startups] (http://www.swissstartups.org/)  
-- Toronto, ON - 
-- Vancouver, B.C. - 
-- Vienna, Austria - [StartVIE](http://www.startvie.at) 
+- Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)  
+- Switzerland - [Swiss Startups](http://www.swissstartups.org/)  
+- Toronto, ON - [Toronto Tech Startup](http://www.torontotechstartup.com/)  
+- Vancouver, B.C. - [Vancouver Tech Startup](http://www.vancouvertechstartup.com/)  
+- Vienna, Austria - [StartVIE](http://www.startvie.at)  
+- Waterloo, ON - [Waterloo Tech Startup](http://www.waterlootechstartup.com/)  
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
 
 Coming soon:  
