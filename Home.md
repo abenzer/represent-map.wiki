@@ -33,12 +33,13 @@ Add your website here when you have it up and running!
 - Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)
 - Eastern Europe - [New Europe](http://eaststartmap.com/all/)
 - Boise, Id. - [Startup Boise](http://startupboise.org)
+- London - [Startup London] (http://london.startupdojo.co.uk)
 
 Coming soon:  
 Boulder  
 Toronto  
 Scandinavia (Copenhagen, Denmark; Helsinki, Finland; Reykjavik, Iceland; Oslo, Norway; Stockholm, Sweden) - Søren Therkelsen & Joel Enquist
-United Kingdom (Including London) 
+United Kingdom 
 
 Silicon Valley, CA. - LinkSV.com & Joel Enquist
 ...
