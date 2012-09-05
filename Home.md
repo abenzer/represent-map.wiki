@@ -15,31 +15,33 @@ Feel free to read the [Press Coverage](https://github.com/abenzer/represent-map/
 
 Add your website here when you have it up and running!  
 
+- Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)
 - Berlin, Germany - [Berlin Startups](http://berlinstartups.com) 
+- Boise, Id. - [Startup Boise](http://startupboise.org)
 - Boston, Ma. - [Boston Founded](http://www.bostonfounded.com/) 
+- Colorado Springs, CO - [Startup Colorado Springs](http://startupcoloradosprings.com/map/)  
+- Eastern Europe - [New Europe](http://eaststartmap.com/all/)
+- Edmonton, AB - [
 - Hawaii - [Aloha Startups](http://www.alohastartups.com/map/) 
-- Kiel, Germany - [Kiel Startups](http://kielstartups.com) 
 - Israel - [Mapped In Israel](http://mappedinisrael.com/)  
+- Kiel, Germany - [Kiel Startups](http://kielstartups.com) 
 - Linz, Austria - [StartUP Linz](http://startuplinz.at/)  
+- London, UK - [Startup Map London](http://www.startupmaplondon.co.uk/)  
+- London - [Startup London] (http://london.startupdojo.co.uk)
 - Los Angeles, Ca. - [LA Coffee Club](http://lacoffeeclub.com/roaster-map/)  
+- Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)
 - Netherlands - [Netherlands](http://startupmap.nl)  
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
 - Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)
-- Vienna, Austria - [StartVIE](http://www.startvie.at) 
 - Switzerland - [Swiss Startups] (http://www.swissstartups.org/)  
+- Toronto, ON - 
+- Vancouver, B.C. - 
+- Vienna, Austria - [StartVIE](http://www.startvie.at) 
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
-- Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)
-- Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)
-- Eastern Europe - [New Europe](http://eaststartmap.com/all/)
-- Boise, Id. - [Startup Boise](http://startupboise.org)
-- London - [Startup London] (http://london.startupdojo.co.uk)
 
 Coming soon:  
 Boulder  
-Toronto  
 Scandinavia (Copenhagen, Denmark; Helsinki, Finland; Reykjavik, Iceland; Oslo, Norway; Stockholm, Sweden) - Søren Therkelsen & Joel Enquist
-United Kingdom 
-
 Silicon Valley, CA. - LinkSV.com & Joel Enquist
 ...
