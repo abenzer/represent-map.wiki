@@ -37,6 +37,7 @@ Add your website here when you have it up and running!
 - Ottawa, ON - [Ottawa Tech Startup](http://www.ottawatechstartup.com/)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
 - Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)  
+- Singapore, Singapore - [Represent.sg](http://www.represent.sg) 
 - Switzerland - [Swiss Startups](http://www.swissstartups.org/)  
 - Toronto, ON - [Toronto Tech Startup](http://www.torontotechstartup.com/)  
 - Vancouver, B.C. - [Vancouver Tech Startup](http://www.vancouvertechstartup.com/)  
