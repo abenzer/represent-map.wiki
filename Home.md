@@ -38,6 +38,7 @@ Add your website here when you have it up and running!
 - Ottawa, ON - [Ottawa Tech Startup](http://www.ottawatechstartup.com/)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
 - Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)  
+- Silicon Valley, CA - [Represent SV](http://www.RepresentSV.com) 
 - Singapore, Singapore - [Represent.sg](http://www.represent.sg) 
 - Switzerland - [Swiss Startups](http://www.swissstartups.org/)  
 - Toronto, ON - [Toronto Tech Startup](http://www.torontotechstartup.com/)  
@@ -49,5 +50,4 @@ Add your website here when you have it up and running!
 Coming soon:  
 Boulder  
 Scandinavia (Copenhagen, Denmark; Helsinki, Finland; Reykjavik, Iceland; Oslo, Norway; Stockholm, Sweden) - Søren Therkelsen & Joel Enquist
-Silicon Valley, CA. - LinkSV.com & Joel Enquist
 ...
