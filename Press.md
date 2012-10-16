@@ -7,6 +7,7 @@ Here's all the write-ups on Represent.LA:
 [SoCalTech](http://www.socaltech.com/represent_la_looks_to_map_la_startups/s-0043120.html)  
 [Brad Feld's Blog](http://www.feld.com/wp/archives/2012/08/denver-startups-get-on-the-map.html)  
 [WSJ](http://online.wsj.com/article/SB10000872396390444450004578004381307933850.html?mod=WSJ_hps_LEFTTopStories)  
+[Bloomberg](http://mobile.bloomberg.com/news/2012-10-16/silicon-beach-draws-startups-moving-to-l-a-as-office-rents-jump.html)  
 [KPCC](http://www.scpr.org/blogs/economy/2012/06/08/6555/possibly-meaningless-l-startup-map-everyone-talkin/)  
 [EByline](http://ebyline.biz/2012/06/representla-puts-ebyline-on-the-map/)  
 [LA Startups](http://lastartups.wordpress.com/2012/06/09/los-angeles-startups-on-the-map-literally/)  
