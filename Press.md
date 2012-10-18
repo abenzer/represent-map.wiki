@@ -16,5 +16,5 @@ Here's all the write-ups on Represent.LA:
 [Yo Venice](http://www.yovenice.com/2012/06/04/mapping-the-la-tech-scene/)  
 [Sean Bonner's Blog](http://blog.seanbonner.com/2012/06/05/represent-la/)  
 [USA Today](http://www.usatoday.com/tech/news/story/2012-07-15/silicon-beach/56241864/1?sf5107501=1)  
-[NBC](http://www.nbclosangeles.com/news/local/Cornerstone-on-Demand-Jobs-Employment-Los-Angeles-LA-Billboard-164834256.html)
+[NBC](http://www.nbclosangeles.com/news/local/Cornerstone-on-Demand-Jobs-Employment-Los-Angeles-LA-Billboard-164834256.html)  
 [SocialMediaWeek](http://socialmediaweek.org/losangeles/2012/08/23/represent-la-through-a-map-of-our-start-up-tech-community/)
