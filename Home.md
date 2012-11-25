@@ -39,6 +39,7 @@ Add your website here when you have it up and running!
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
 - Ottawa, ON - [Ottawa Tech Startup](http://www.ottawatechstartup.com/)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
+- Salzburg, Austria - [Startup Salzburg] (http://www.startupsalzburg.at)
 - Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)  
 - Silicon Valley, CA - [Represent SV](http://www.RepresentSV.com) 
 - Singapore, Singapore - [Represent.sg](http://www.represent.sg) 
