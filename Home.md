@@ -49,6 +49,7 @@ Add your website here when you have it up and running!
 - Vienna, Austria - [StartVIE](http://www.startvie.at)  
 - Waterloo, ON - [Waterloo Tech Startup](http://www.waterlootechstartup.com/)  
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
+- Arab countries - [Arabs Startups](http://www.arabs-startups.com)
 
 Coming soon:  
 Boulder  
