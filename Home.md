@@ -37,6 +37,7 @@ Add your website here when you have it up and running!
 - Moncton, New Brunswick, Canada - [RepresentMoncton](http://representmoncton.com/)  
 - Montreal, QB - [Montreal Tech Startup](http://www.montrealtechstartup.com/)  
 - Netherlands - [Netherlands](http://startupmap.nl)  
+- Norway - [Startup Norway](http://www.startupnorway.com/startup-map/) 
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
 - Ottawa, ON - [Ottawa Tech Startup](http://www.ottawatechstartup.com/)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
