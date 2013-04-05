@@ -29,6 +29,7 @@ Add your website here when you have it up and running!
 - Israel - [Mapped In Israel](http://mappedinisrael.com/)  
 - Kiel, Germany - [Kiel Startups](http://kielstartups.com)  
 - Kenyan Startups - [Startup Kenya] (http://www.startupkenya.org/)
+- Las Vegas - [Vegas Tech Map] (http://vegastechmap.com)
 - Linz, Austria - [StartUP Linz](http://startuplinz.at/)  
 - London, UK - [Startup Map London](http://www.startupmaplondon.co.uk/)  
 - London - [Startup London] (http://london.startupdojo.co.uk)  
