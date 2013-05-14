@@ -16,10 +16,12 @@ Feel free to read the [Press Coverage](https://github.com/abenzer/represent-map/
 Add your website here when you have it up and running!  
 
 - Baltimore, Md. - [BaltimoreTech](http://map.baltimoretech.net/)  
+- Belo Horizonte, Brazil - [San Pedro Valley](http://sanpedrovalley.org)
 - Berlin, Germany - [Berlin Startups](http://berlinstartups.com)  
 - Boise, Id. - [Startup Boise](http://startupboise.org)  
 - Boston, Ma. - [Boston Founded](http://www.bostonfounded.com/)  
 - Calgary, AB - [Calgary Tech Startup](http://www.calgarytechstartup.com/)  
+- Campinas, Brazil - [Campinas Valley](http://www.campinasvalley.org)
 - Colorado Springs, CO - [Startup Colorado Springs](http://startupcoloradosprings.com/map/)  
 - Eastern Europe - [New Europe](http://eaststartmap.com/all/)  
 - Edmonton, AB - [Edmonton Tech Startup](http://www.edmontontechstartup.com/)
@@ -42,6 +44,8 @@ Add your website here when you have it up and running!
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
 - Ottawa, ON - [Ottawa Tech Startup](http://www.ottawatechstartup.com/)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
+- Recife, Brazil - [StartupPE](http://www.startupe.com.br)
+- Rio de Janeiro, Brazil - [Carioca{Valley}](http://cariocavalley.org)
 - Salzburg, Austria - [Startup Salzburg] (http://www.startupsalzburg.at)
 - Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)  
 - Silicon Valley, CA - [Represent SV](http://www.RepresentSV.com) 
@@ -53,10 +57,8 @@ Add your website here when you have it up and running!
 - Waterloo, ON - [Waterloo Tech Startup](http://www.waterlootechstartup.com/)  
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
 - Arab countries - [Arabs Startups](http://www.arabs-startups.com)
-- Recife, Brazil - [StartupPE](http://www.startupe.com.br)
-- Rio de Janeiro, Brazil - [Carioca{Valley}](http://cariocavalley.org)
-- Belo Horizonte, Brazil - [San Pedro Valley](http://sanpedrovalley.org)
-- Campinas, Brazil - [Campinas Valley](http://www.campinasvalley.org)
+
+
 
 Coming soon:  
 Boulder  
