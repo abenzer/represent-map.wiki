@@ -58,6 +58,7 @@ Add your website here when you have it up and running!
 - Waterloo, ON - [Waterloo Tech Startup](http://www.waterlootechstartup.com/)  
 - US 101 Corridor - [Represent US101](http://www.startupguide.me/map/)  
 - Arab countries - [Arabs Startups](http://www.arabs-startups.com)
+- Austin, TX - [ATXup](http://www.atxup.com)
 
 
 
