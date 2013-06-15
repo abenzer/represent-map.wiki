@@ -30,6 +30,7 @@ Add your website here when you have it up and running!
 - Hawaii - [Aloha Startups](http://www.alohastartups.com/map/)
 - Jewnovations (http:/www.jewnovations.com)  
 - Israel - [Mapped In Israel](http://mappedinisrael.com/)  
+- India  - [Mapped India] (http://mappedindia.com/)
 - Kiel, Germany - [Kiel Startups](http://kielstartups.com)  
 - Kenyan Startups - [Startup Kenya] (http://www.startupkenya.org/)
 - Las Vegas - [Vegas Tech Map] (http://vegastechmap.com)
