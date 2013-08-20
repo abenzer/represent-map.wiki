@@ -28,6 +28,7 @@ Add your website here when you have it up and running!
 - Edmonton, AB - [Edmonton Tech Startup](http://www.edmontontechstartup.com/)
 - Great Britain - [Tech Britain](http://techbritain.com/alpha/)
 - Hawaii - [Aloha Startups](http://www.alohastartups.com/map/)
+- Helsinki, Finland - [Helsinki.co](http://helsinki.co/)
 - Jewnovations (http:/www.jewnovations.com)  
 - Israel - [Mapped In Israel](http://mappedinisrael.com/)  
 - India  - [Mapped India] (http://mappedindia.com/)
@@ -65,5 +66,5 @@ Add your website here when you have it up and running!
 
 Coming soon:  
 Boulder  
-Scandinavia (Copenhagen, Denmark; Helsinki, Finland; Reykjavik, Iceland; Oslo, Norway; Stockholm, Sweden) - Søren Therkelsen & Joel Enquist
+Scandinavia (Copenhagen, Denmark; Reykjavik, Iceland; Oslo, Norway; Stockholm, Sweden) - Søren Therkelsen & Joel Enquist
 ...
