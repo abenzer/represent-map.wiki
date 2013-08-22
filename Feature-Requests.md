@@ -1,3 +1,7 @@
+**New**  
+- Jobs 
+- Feedback
+
 **Events**  
 - Add events to the map  
 
