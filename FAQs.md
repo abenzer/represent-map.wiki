@@ -1,3 +1,7 @@
+**How do I add an event?**  
+Create an event on eventbrite.com and make sure the word 'startup' is in it  
+It will display on the map within a day.  
+
 **How do I center my map?**  
 Edit Index.php  
 center: new google.maps.LatLng(34.034453,-118.341293)  
