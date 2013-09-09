@@ -11,6 +11,7 @@ Here's all the write-ups on Represent.LA:
 [KPCC](http://www.scpr.org/blogs/economy/2012/06/08/6555/possibly-meaningless-l-startup-map-everyone-talkin/)
 
 [New York Times](http://boss.blogs.nytimes.com/2013/09/06/is-silicon-beach-being-over-hyped/?_r=2)
+
 [Gizmodo](http://gizmodo.com/is-l-a-too-spread-out-to-be-a-tech-center-1277893444?utm_campaign=socialflow_gizmodo_twitter&utm_source=gizmodo_twitter&utm_medium=socialflow)
 
 [KPCC (again)](http://www.scpr.org/news/2013/05/06/37115/la-is-a-technology-oasis-for-some-a-tech-desert-fo/)  
