@@ -1,6 +1,6 @@
 **How do I add an event?**  
 Create an event on eventbrite.com and make sure the word 'startup' is in it  
-It will display on the map within a day.  
+It will display on the map within one day if the event is within 3 months time.  
 
 **How do I center my map?**  
 Edit Index.php  
