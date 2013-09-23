@@ -1,6 +1,7 @@
 **New**  
 - Jobs 
 - Feedback
+- Add/Edit entry Types (startups, accelerators, etc)
 
 **Events**  
 - Add events to the map  
