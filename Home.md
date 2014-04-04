@@ -63,6 +63,7 @@ Add your website here when you have it up and running!
 - Arab countries - [Arabs Startups](http://www.arabs-startups.com)
 - Austin, TX - [ATXup](http://www.atxup.com)
 - World - [BitcoinStartupList](http://www.bitcoinstartuplist.org)
+- Michigan - [RepresentMI](https://representmi.com) (Also [Detroit](https://representmi.com/detroit) and [Ann Arbor](https://representmi.com/ann-arbor))
 
 
 
