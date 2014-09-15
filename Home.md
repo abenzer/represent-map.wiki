@@ -27,6 +27,7 @@ Add your website here when you have it up and running!
 - Eastern Europe - [New Europe](http://eaststartmap.com/all/)  
 - Edmonton, AB - [Edmonton Tech Startup](http://www.edmontontechstartup.com/)
 - Great Britain - [Tech Britain](http://techbritain.com/alpha/)
+- France - [la carte des startups](http://www.lacartedesstartups.fr)
 - Hawaii - [Aloha Startups](http://www.alohastartups.com/map/)
 - Helsinki, Finland - [Helsinki.co](http://helsinki.co/)
 - Jewnovations (http:/www.jewnovations.com)  
