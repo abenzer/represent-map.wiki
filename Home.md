@@ -48,7 +48,7 @@ Add your website here when you have it up and running!
 - Orange County, Ca. - [Squeezed In Orange County](http://squeezedinorangecounty.com)  
 - Ottawa, ON - [Ottawa Tech Startup](http://www.ottawatechstartup.com/)  
 - Pennsylvania - [Represent PA](http://www.representpa.com/)  
-- Recife, Brazil - [StartupPE](http://www.startupe.com.br)
+- Recife, Brazil - [Startup PE](http://www.startuppe.com)
 - Rio de Janeiro, Brazil - [Carioca{Valley}](http://cariocavalley.org)
 - Salzburg, Austria - [Startup Salzburg] (http://www.startupsalzburg.at)
 - Seattle, Wa. - [StartupSeattle](http://www.startupSeattle.org/map)  
